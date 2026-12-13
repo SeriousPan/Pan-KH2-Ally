@@ -1,0 +1,455 @@
+- id: 0x0521
+  en: Pan
+  sp: Pan
+  fr: Pan
+  gr: Pan
+  it: Pan
+- id: 0x05D4
+  en: Copper Chopper
+  sp: Copper Chopper
+  fr: Copper Chopper
+  gr: Copper Chopper
+  it: Copper Chopper
+- id: 0x05D5
+  en: A "two-handed" greatsword made of copper.  
+  sp: A "two-handed" greatsword made of copper.   
+  fr: A "two-handed" greatsword made of copper. 
+  gr: A "two-handed" greatsword made of copper. 
+  it: A "two-handed" greatsword made of copper. 
+- id: 0x2073
+  en: Cast-Iron Claymore
+  sp: Cast-Iron Claymore
+  fr: Cast-Iron Claymore
+  gr: Cast-Iron Claymore
+  it: Cast-Iron Claymore
+- id: 0x2074
+  en: Made of iron. Very powerful and beloved by
+       
+      by fans at the coliseum.
+  sp: Made of iron. Very powerful and beloved by
+       
+      by fans at the coliseum.
+  fr: Made of iron. Very powerful and beloved by
+       
+      by fans at the coliseum.
+  gr: Made of iron. Very powerful and beloved by
+       
+      by fans at the coliseum.
+  it: Made of iron. Very powerful and beloved by
+       
+      by fans at the coliseum.
+- id: 0x2075
+  en: High King's Sword
+  sp: High King's Sword
+  fr: High King's Sword
+  gr: High King's Sword
+  it: High King's Sword
+- id: 0x2076
+  en: Its sheer size often scares foes 
+      
+     and friends alike. 
+  sp: Its sheer size often scares foes 
+      
+     and friends alike. 
+  fr: Its sheer size often scares foes 
+      
+     and friends alike. 
+  gr: Its sheer size often scares foes 
+      
+     and friends alike. 
+  it: Its sheer size often scares foes 
+      
+     and friends alike. 
+- id: 0x2077
+  en: Black Blade
+  sp: Black Blade
+  fr: Black Blade
+  gr: Black Blade
+  it: Black Blade
+- id: 0x2078
+  en: Shiny black blade that slays foes with ease.
+  sp: Shiny black blade that slays foes with ease.
+  fr: Shiny black blade that slays foes with ease.
+  gr: Shiny black blade that slays foes with ease.
+  it: Shiny black blade that slays foes with ease.
+- id: 0x2079
+  en: Karmafire Greatsword
+  sp: Karmafire Greatsword
+  fr: Karmafire Greatsword
+  gr: Karmafire Greatsword
+  it: Karmafire Greatsword
+- id: 0x207A
+  en: A blade inspired by dear Dwarven friends. 
+  sp: A blade inspired by dear Dwarven friends. 
+  fr: A blade inspired by dear Dwarven friends. 
+  gr: A blade inspired by dear Dwarven friends. 
+  it: A blade inspired by dear Dwarven friends. 
+- id: 0x207B
+  en: Legends Blade
+  sp: Legends Blade
+  fr: Legends Blade
+  gr: Legends Blade
+  it: Legends Blade
+- id: 0x207C
+  en: A Toy-like greatsword for all ages... 
+  
+      if you can lift it! 
+  sp: A Toy-like greatsword for all ages... 
+  
+      if you can lift it! 
+  fr: A Toy-like greatsword for all ages... 
+  
+      if you can lift it! 
+  gr: A Toy-like greatsword for all ages... 
+  
+      if you can lift it! 
+  it: A Toy-like greatsword for all ages... 
+  
+      if you can lift it! 
+- id: 0x207D
+  en: Purple Rambleblade
+  sp: Purple Rambleblade
+  fr: Purple Rambleblade
+  gr: Purple Rambleblade
+  it: Purple Rambleblade
+- id: 0x207E
+  en: A graceful blade that's size can be used for defense.
+  sp: A graceful blade that's size can be used for defense.
+  fr: A graceful blade that's size can be used for defense.
+  gr: A graceful blade that's size can be used for defense.
+  it: A graceful blade that's size can be used for defense.
+- id: 0x207F
+  en: Rift Blade
+  sp: Rift Blade
+  fr: Rift Blade
+  gr: Rift Blade
+  it: Rift Blade
+- id: 0x2080
+  en: A black blade adorned by crimson lines.
+  sp: A black blade adorned by crimson lines.
+  fr: A black blade adorned by crimson lines.
+  gr: A black blade adorned by crimson lines.
+  it: A black blade adorned by crimson lines.
+- id: 0x3E4A
+  en: Heroes Blade
+  sp: Heroes Blade
+  fr: Heroes Blade
+  gr: Heroes Blade
+  it: Heroes Blade
+- id: 0x3E4B
+  en: A Blade once wielded by a storybook hero.
+  sp: A Blade once wielded by a storybook hero.
+  fr: A Blade once wielded by a storybook hero.
+  gr: A Blade once wielded by a storybook hero.
+  it: A Blade once wielded by a storybook hero.
+- id: 0x2081
+  en: Heroes Blade
+  sp: Heroes Blade
+  fr: Heroes Blade
+  gr: Heroes Blade
+  it: Heroes Blade
+- id: 0x2082
+  en: A Blade once wielded by a storybook hero.
+  sp: A Blade once wielded by a storybook hero.
+  fr: A Blade once wielded by a storybook hero.
+  gr: A Blade once wielded by a storybook hero.
+  it: A Blade once wielded by a storybook hero.
+- id: 0x5381
+  en: Heroes Blade+
+  sp: Heroes Blade+
+  fr: Heroes Blade+
+  gr: Heroes Blade+
+  it: Heroes Blade+
+- id: 0x5382
+  en: A Blade once wielded by a storybook hero.
+  sp: A Blade once wielded by a storybook hero.
+  fr: A Blade once wielded by a storybook hero.
+  gr: A Blade once wielded by a storybook hero.
+  it: A Blade once wielded by a storybook hero.
+- id: 0x2083
+  en: Unknown Buster
+  sp: Unknown Buster
+  fr: Unknown Buster
+  gr: Unknown Buster
+  it: Unknown Buster
+- id: 0x2084
+  en: Symbolizes the unknown threats in the darkness.
+  sp: Symbolizes the unknown threats in the darkness.
+  fr: Symbolizes the unknown threats in the darkness.
+  gr: Symbolizes the unknown threats in the darkness.
+  it: Symbolizes the unknown threats in the darkness.
+- id: 0x3E00
+  en: Aur Blade
+  sp: Aur Blade
+  fr: Aur Blade
+  gr: Aur Blade
+  it: Aur Blade
+- id: 0x3E01
+  en: Greatsword that sealed a great beast's power. 
+  sp: Greatsword that sealed a great beast's power. 
+  fr: Greatsword that sealed a great beast's power. 
+  gr: Greatsword that sealed a great beast's power. 
+  it: Greatsword that sealed a great beast's power. 
+- id: 0x3E56
+  en: Lectalis Blade 
+  sp: Lectalis Blade 
+  fr: Lectalis Blade 
+  gr: Lectalis Blade 
+  it: Lectalis Blade 
+- id: 0x3E57
+  en: A sword filled with holy power once wielded 
+      
+      by an Angel long ago...
+  sp: A sword filled with holy power once wielded 
+      
+      by an Angel long ago...
+  fr: A sword filled with holy power once wielded 
+      
+      by an Angel long ago...
+  gr: A sword filled with holy power once wielded 
+      
+      by an Angel long ago...
+- id: 0x4E47
+  en: Pan-Blade
+  sp: Pan-Blade
+  fr: Pan-Blade
+  gr: Panklinge
+  it: Pan-Blade
+- id: 0x4E48
+  en: An Pan that swings an Pan?
+  sp: An Pan that swings an Pan?
+  fr: An Pan that swings an Pan?
+  gr: An Pan that swings an Pan?
+  it: An Pan that swings an Pan?
+- id: 0x4E49
+  en: Pan-Blade
+  sp: Pan-Blade
+  fr: Pan-Blade
+  gr: Panklinge
+  it: Pan-Blade
+- id: 0x4E4A
+  en: An Pan that swings an Pan?
+  sp: An Pan that swings an Pan?
+  fr: An Pan that swings an Pan?
+  gr: An Pan that swings an Pan?
+  it: An Pan that swings an Pan?
+- id: 0x4E4B
+  en: Royal Radiance
+  sp: Corona eterna
+  fr: Couronne absolue
+  gr: Königsglanz
+  it: Splendore reale
+- id: 0x4E4C
+  en: The most powerful of Keyblades. When equipped,
+
+      it increases the speed at which the command
+
+      gauge fills.
+  sp: La llave espada más poderosa de todas Hace que el
+
+      indicador de comandos se llene más rápido.
+  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+
+      de commandes se remplit plus vite.
+  gr: Das stärkste aller Schlüsselschwerter.
+
+      Bei Ausrüsten füllt sich die Kommandoleiste
+
+      schneller.
+  it: Il Keyblade più potente. Aumenta la velocità alla
+
+      quale si riempe la barra dei comandi.
+- id: 0x4E4D
+  en: Royal Radiance+
+  sp: Corona eterna+
+  fr: Couronne absolue+
+  gr: Königsglanz+
+  it: Splendore reale+
+- id: 0x4E4E
+  en: The most powerful of Keyblades. When equipped,
+
+      it increases the speed at which the command
+
+      gauge fills.
+  sp: La llave espada más poderosa de todas Hace que el
+
+      indicador de comandos se llene más rápido.
+  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+
+      de commandes se remplit plus vite.
+  gr: Das stärkste aller Schlüsselschwerter.
+
+      Bei Ausrüsten füllt sich die Kommandoleiste
+
+      schneller.
+  it: Il Keyblade più potente. Aumenta la velocità alla
+
+      quale si riempe la barra dei comandi.
+- id: 0x4E4F
+  en: Royal Radiance++
+  sp: Corona eterna++
+  fr: Couronne absolue++
+  gr: Königsglanz++
+  it: Splendore reale++
+- id: 0x4E50
+  en: The most powerful of Keyblades. When equipped,
+
+      it increases the speed at which the command
+
+      gauge fills.
+  sp: La llave espada más poderosa de todas Hace que el
+
+      indicador de comandos se llene más rápido.
+  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+
+      de commandes se remplit plus vite.
+  gr: Das stärkste aller Schlüsselschwerter.
+
+      Bei Ausrüsten füllt sich die Kommandoleiste
+
+      schneller.
+  it: Il Keyblade più potente. Aumenta la velocità alla
+
+      quale si riempe la barra dei comandi.
+- id: 0x4E51
+  en: Royal Radiance+++
+  sp: Corona eterna+++
+  fr: Couronne absolue+++
+  gr: Königsglanz+++
+  it: Splendore reale+++
+- id: 0x4E52
+  en: The most powerful of Keyblades. When equipped,
+
+      it increases the speed at which the command
+
+      gauge fills.
+  sp: La llave espada más poderosa de todas Hace que el
+
+      indicador de comandos se llene más rápido.
+  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+
+      de commandes se remplit plus vite.
+  gr: Das stärkste aller Schlüsselschwerter.
+
+      Bei Ausrüsten füllt sich die Kommandoleiste
+
+      schneller.
+  it: Il Keyblade più potente. Aumenta la velocità alla
+
+      quale si riempe la barra dei comandi.
+- id: 0x4E53
+  en: Royal Radiance++++
+  sp: Corona eterna++++
+  fr: Couronne absolue++++
+  gr: Königsglanz++++
+  it: Splendore reale++++
+- id: 0x4E54
+  en: The most powerful of Keyblades. When equipped,
+
+      it increases the speed at which the command
+
+      gauge fills.
+  sp: La llave espada más poderosa de todas Hace que el
+
+      indicador de comandos se llene más rápido.
+  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+
+      de commandes se remplit plus vite.
+  gr: Das stärkste aller Schlüsselschwerter.
+
+      Bei Ausrüsten füllt sich die Kommandoleiste
+
+      schneller.
+  it: Il Keyblade più potente. Aumenta la velocità alla
+
+      quale si riempe la barra dei comandi.
+- id: 0x3C7D
+  en: Gigagash
+  sp: Gigagash
+  fr: Gigagash
+  gr: Gigagash
+  it: Gigagash
+- id: 0x3C96
+  en: Gigathrow
+  sp: Gigathrow
+  fr: Gigathrow
+  gr: Gigathrow
+  it: Gigathrow
+- id: 0x3C97
+  en: Pan throws her Keyblade.
+  sp: Pan throws her Keyblade.
+  fr: Pan throws her Keyblade.
+  gr: Pan wirft sein Schlüsselschwert auf Gegner.
+  it: Pan throws her Keyblade.
+- id: 0x3C81
+  en: Charge Tackle
+  sp: Charge Tackle
+  fr: Charge Tackle
+  gr: Charge Tackle
+  it: Charge Tackle
+- id: 0x3C82
+  en: An effective attack, where Pan dashes forward
+
+      with a fire ring around her.
+  sp: An effective attack, where Pan dashes forward
+
+      with a fire ring around her.
+  fr: An effective attack, where Pan dashes forward
+
+      with a fire ring around her.
+  gr: An effective attack, where Pan dashes forward
+
+      with a fire ring around her.
+  it: An effective attack, where Pan dashes forward
+
+      with a fire ring around her.
+- id: 0x333B
+  en: Plate Impact 
+  sp: Plate Impact 
+  fr: Plate Impact 
+  gr: Plate Impact 
+  it: Plate Impact 
+- id: 0x333C
+  en: A Powerful one time attack Limit that destroys every
+
+      little Enemy in an instant. Deals Massive Aoe DMG.
+  sp: A Powerful one time attack Limit that destroys every
+
+      little Enemy in an instant. Deals Massive Aoe DMG.
+  fr: A Powerful one time attack Limit that destroys every
+
+      little Enemy in an instant. Deals Massive Aoe DMG.
+  gr: A Powerful one time attack Limit that destroys every
+
+      little Enemy in an instant. Deals Massive Aoe DMG.
+  it: A Powerful one time attack Limit that destroys every
+
+      little Enemy in an instant. Deals Massive Aoe DMG.
+- id: 0x333D
+  en: Don't use Ther!
+  sp: Don't use Ther!
+  fr: Don't use Ther!
+  gr: Don't use Ther!
+  it: Don't use Ther!
+- id: 0x333E
+  en: I was not able to make a cool second Limit sorry.
+
+      Ther Limit does just too many changes.
+  sp: I was not able to make a cool second Limit sorry.
+
+      Ther Limit does just too many changes.
+  fr: I was not able to make a cool second Limit sorry.
+
+      Ther Limit does just too many changes.
+  gr: I was not able to make a cool second Limit sorry.
+
+      Ther Limit does just too many changes.
+  it: I was not able to make a cool second Limit sorry.
+
+      Ther Limit does just too many changes.
+- id: 0x0498
+  en: Earth Eruption
+  sp: Earth Eruption
+  fr: Earth Eruption
+  gr: Erdausbruch
+  it: Earth Eruption
