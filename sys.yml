@@ -17,27 +17,27 @@
   gr: A "two-handed" greatsword made of copper. 
   it: A "two-handed" greatsword made of copper. 
 - id: 0x2073
-  en: Cast-Iron Claymore
-  sp: Cast-Iron Claymore
-  fr: Cast-Iron Claymore
-  gr: Cast-Iron Claymore
-  it: Cast-Iron Claymore
+  en: Iron Claymore
+  sp: Iron Claymore
+  fr: Iron Claymore
+  gr: Iron Claymore
+  it: Iron Claymore
 - id: 0x2074
-  en: Made of iron. Very powerful and beloved by
+  en: Made of iron. Very powerful, used by
        
-      by fans at the coliseum.
-  sp: Made of iron. Very powerful and beloved by
+      many at the coliseum.
+  sp: Made of iron. Very powerful, used by
        
-      by fans at the coliseum.
-  fr: Made of iron. Very powerful and beloved by
+      many at the coliseum.
+  fr: Made of iron. Very powerful, used by
        
-      by fans at the coliseum.
-  gr: Made of iron. Very powerful and beloved by
+      many at the coliseum.
+  gr: Made of iron. Very powerful, used by
        
-      by fans at the coliseum.
-  it: Made of iron. Very powerful and beloved by
+      many at the coliseum.
+  it: Made of iron. Very powerful, used by
        
-      by fans at the coliseum.
+      many at the coliseum.
 - id: 0x2075
   en: High King's Sword
   sp: High King's Sword
@@ -73,11 +73,11 @@
   gr: Shiny black blade that slays foes with ease.
   it: Shiny black blade that slays foes with ease.
 - id: 0x2079
-  en: Karmafire Greatsword
-  sp: Karmafire Greatsword
-  fr: Karmafire Greatsword
-  gr: Karmafire Greatsword
-  it: Karmafire Greatsword
+  en: Karma Greatsword
+  sp: Karma Greatsword
+  fr: Karma Greatsword
+  gr: Karma Greatsword
+  it: Karma Greatsword
 - id: 0x207A
   en: A blade inspired by dear Dwarven friends. 
   sp: A blade inspired by dear Dwarven friends. 
@@ -107,17 +107,27 @@
   
       if you can lift it! 
 - id: 0x207D
-  en: Purple Rambleblade
-  sp: Purple Rambleblade
-  fr: Purple Rambleblade
-  gr: Purple Rambleblade
-  it: Purple Rambleblade
+  en: Rambleblade
+  sp: Rambleblade
+  fr: Rambleblade
+  gr: Rambleblade
+  it: Rambleblade
 - id: 0x207E
-  en: A graceful blade that's size can be used for defense.
-  sp: A graceful blade that's size can be used for defense.
-  fr: A graceful blade that's size can be used for defense.
-  gr: A graceful blade that's size can be used for defense.
-  it: A graceful blade that's size can be used for defense.
+  en: A graceful blade that's size can 
+  
+      be used for defense.
+  sp: A graceful blade that's size can 
+  
+      be used for defense.
+  fr: A graceful blade that's size can 
+  
+      be used for defense.
+  gr: A graceful blade that's size can 
+  
+      be used for defense.
+  it: A graceful blade that's size can 
+  
+      be used for defense.
 - id: 0x207F
   en: Rift Blade
   sp: Rift Blade
@@ -137,23 +147,43 @@
   gr: Heroes Blade
   it: Heroes Blade
 - id: 0x3E4B
-  en: A Blade once wielded by a storybook hero.
-  sp: A Blade once wielded by a storybook hero.
-  fr: A Blade once wielded by a storybook hero.
-  gr: A Blade once wielded by a storybook hero.
-  it: A Blade once wielded by a storybook hero.
+  en: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  sp: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  fr: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  gr: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  it: A blade once wielded by a storybook
+       
+      hero from Melsandy.
 - id: 0x2081
-  en: Heroes Blade
-  sp: Heroes Blade
-  fr: Heroes Blade
-  gr: Heroes Blade
-  it: Heroes Blade
+  en: Heroes Blade+
+  sp: Heroes Blade+
+  fr: Heroes Blade+
+  gr: Heroes Blade+
+  it: Heroes Blade+
 - id: 0x2082
-  en: A Blade once wielded by a storybook hero.
-  sp: A Blade once wielded by a storybook hero.
-  fr: A Blade once wielded by a storybook hero.
-  gr: A Blade once wielded by a storybook hero.
-  it: A Blade once wielded by a storybook hero.
+  en: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  sp: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  fr: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  gr: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  it: A blade once wielded by a storybook
+       
+      hero from Melsandy.
 - id: 0x5381
   en: Heroes Blade+
   sp: Heroes Blade+
@@ -161,11 +191,21 @@
   gr: Heroes Blade+
   it: Heroes Blade+
 - id: 0x5382
-  en: A Blade once wielded by a storybook hero.
-  sp: A Blade once wielded by a storybook hero.
-  fr: A Blade once wielded by a storybook hero.
-  gr: A Blade once wielded by a storybook hero.
-  it: A Blade once wielded by a storybook hero.
+  en: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  sp: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  fr: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  gr: A blade once wielded by a storybook
+       
+      hero from Melsandy.
+  it: A blade once wielded by a storybook
+       
+      hero from Melsandy.
 - id: 0x2083
   en: Unknown Buster
   sp: Unknown Buster
@@ -173,11 +213,21 @@
   gr: Unknown Buster
   it: Unknown Buster
 - id: 0x2084
-  en: Symbolizes the unknown threats in the darkness.
-  sp: Symbolizes the unknown threats in the darkness.
-  fr: Symbolizes the unknown threats in the darkness.
-  gr: Symbolizes the unknown threats in the darkness.
-  it: Symbolizes the unknown threats in the darkness.
+  en: Symbolizes the unknown threats in the
+       
+      darkness.
+  sp: Symbolizes the unknown threats in the
+       
+      darkness.
+  fr: Symbolizes the unknown threats in the
+       
+      darkness.
+  gr: Symbolizes the unknown threats in the
+       
+      darkness.
+  it: Symbolizes the unknown threats in the
+       
+      darkness.
 - id: 0x3E00
   en: Aur Blade
   sp: Aur Blade
@@ -197,193 +247,223 @@
   gr: Lectalis Blade 
   it: Lectalis Blade 
 - id: 0x3E57
-  en: A sword filled with holy power once wielded 
+  en: A sword filled with holy power sacrificed 
       
       by an Angel long ago...
-  sp: A sword filled with holy power once wielded 
+  sp: A sword filled with holy power sacrificed 
       
       by an Angel long ago...
-  fr: A sword filled with holy power once wielded 
+  fr: A sword filled with holy power sacrificed 
       
       by an Angel long ago...
-  gr: A sword filled with holy power once wielded 
+  gr: A sword filled with holy power sacrificed 
       
       by an Angel long ago...
 - id: 0x4E47
-  en: Pan-Blade
-  sp: Pan-Blade
-  fr: Pan-Blade
-  gr: Panklinge
-  it: Pan-Blade
+  en: Divine Buster
+  sp: Divine Buster
+  fr: Divine Buster
+  gr: Divine Buster
+  it: Divine Buster
 - id: 0x4E48
-  en: An Pan that swings an Pan?
-  sp: An Pan that swings an Pan?
-  fr: An Pan that swings an Pan?
-  gr: An Pan that swings an Pan?
-  it: An Pan that swings an Pan?
+  en: Claymore of a holy knight.
+  sp: Claymore of a holy knight.
+  fr: Claymore of a holy knight.
+  gr: Claymore of a holy knight.
+  it: Claymore of a holy knight.
 - id: 0x4E49
-  en: Pan-Blade
-  sp: Pan-Blade
-  fr: Pan-Blade
-  gr: Panklinge
-  it: Pan-Blade
+  en: Divine Buster+
+  sp: Divine Buster+
+  fr: Divine Buster+
+  gr: Divine Buster+
+  it: Divine Buster+
 - id: 0x4E4A
-  en: An Pan that swings an Pan?
-  sp: An Pan that swings an Pan?
-  fr: An Pan that swings an Pan?
-  gr: An Pan that swings an Pan?
-  it: An Pan that swings an Pan?
+  en: Claymore of a holy knight.
+  sp: Claymore of a holy knight.
+  fr: Claymore of a holy knight.
+  gr: Claymore of a holy knight.
+  it: Claymore of a holy knight.
 - id: 0x4E4B
-  en: Royal Radiance
-  sp: Corona eterna
-  fr: Couronne absolue
-  gr: Königsglanz
-  it: Splendore reale
+  en: Galactic Greatsword
+  sp: Galactic Greatsword
+  fr: Galactic Greatsword
+  gr: Galactic Greatsword
+  it: Galactic Greatsword
 - id: 0x4E4C
-  en: The most powerful of Keyblades. When equipped,
+  en: The most powerful of Swords. When equipped,
 
-      it increases the speed at which the command
+      it is said it changes to match the beauty
 
-      gauge fills.
-  sp: La llave espada más poderosa de todas Hace que el
+      of its wielder.
+  sp: The most powerful of Swords. When equipped,
 
-      indicador de comandos se llene más rápido.
-  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+      it is said it changes to match the beauty
 
-      de commandes se remplit plus vite.
-  gr: Das stärkste aller Schlüsselschwerter.
+      of its wielder.
+  fr: The most powerful of Swords. When equipped,
 
-      Bei Ausrüsten füllt sich die Kommandoleiste
+      it is said it changes to match the beauty
 
-      schneller.
-  it: Il Keyblade più potente. Aumenta la velocità alla
+      of its wielder.
+  gr: The most powerful of Swords. When equipped,
 
-      quale si riempe la barra dei comandi.
+      it is said it changes to match the beauty
+
+      of its wielder.
+  it: The most powerful of Swords. When equipped,
+
+      it is said it changes to match the beauty
+
+      of its wielder.
 - id: 0x4E4D
-  en: Royal Radiance+
-  sp: Corona eterna+
-  fr: Couronne absolue+
-  gr: Königsglanz+
-  it: Splendore reale+
+  en: Galactic Greatsword+
+  sp: Galactic Greatsword+
+  fr: Galactic Greatsword+
+  gr: Galactic Greatsword+
+  it: Galactic Greatsword+
 - id: 0x4E4E
-  en: The most powerful of Keyblades. When equipped,
+  en: The most powerful of Swords. When equipped,
 
-      it increases the speed at which the command
+      it is said it changes to match the beauty
 
-      gauge fills.
-  sp: La llave espada más poderosa de todas Hace que el
+      of its wielder.
+  sp: The most powerful of Swords. When equipped,
 
-      indicador de comandos se llene más rápido.
-  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+      it is said it changes to match the beauty
 
-      de commandes se remplit plus vite.
-  gr: Das stärkste aller Schlüsselschwerter.
+      of its wielder.
+  fr: The most powerful of Swords. When equipped,
 
-      Bei Ausrüsten füllt sich die Kommandoleiste
+      it is said it changes to match the beauty
 
-      schneller.
-  it: Il Keyblade più potente. Aumenta la velocità alla
+      of its wielder.
+  gr: The most powerful of Swords. When equipped,
 
-      quale si riempe la barra dei comandi.
+      it is said it changes to match the beauty
+
+      of its wielder.
+  it: The most powerful of Swords. When equipped,
+
+      it is said it changes to match the beauty
+
+      of its wielder.
 - id: 0x4E4F
-  en: Royal Radiance++
-  sp: Corona eterna++
-  fr: Couronne absolue++
-  gr: Königsglanz++
-  it: Splendore reale++
+  en: Galactic Greatsword++
+  sp: Galactic Greatsword++
+  fr: Galactic Greatsword++
+  gr: Galactic Greatsword++
+  it: Galactic Greatsword++
 - id: 0x4E50
-  en: The most powerful of Keyblades. When equipped,
+  en: The most powerful of Swords. When equipped,
 
-      it increases the speed at which the command
+      it is said it changes to match the beauty
 
-      gauge fills.
-  sp: La llave espada más poderosa de todas Hace que el
+      of its wielder.
+  sp: The most powerful of Swords. When equipped,
 
-      indicador de comandos se llene más rápido.
-  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+      it is said it changes to match the beauty
 
-      de commandes se remplit plus vite.
-  gr: Das stärkste aller Schlüsselschwerter.
+      of its wielder.
+  fr: The most powerful of Swords. When equipped,
 
-      Bei Ausrüsten füllt sich die Kommandoleiste
+      it is said it changes to match the beauty
 
-      schneller.
-  it: Il Keyblade più potente. Aumenta la velocità alla
+      of its wielder.
+  gr: The most powerful of Swords. When equipped,
 
-      quale si riempe la barra dei comandi.
+      it is said it changes to match the beauty
+
+      of its wielder.
+  it: The most powerful of Swords. When equipped,
+
+      it is said it changes to match the beauty
+
+      of its wielder.
 - id: 0x4E51
-  en: Royal Radiance+++
-  sp: Corona eterna+++
-  fr: Couronne absolue+++
-  gr: Königsglanz+++
-  it: Splendore reale+++
+  en: Galactic Greatsword+++
+  sp: Galactic Greatsword+++
+  fr: Galactic Greatsword+++
+  gr: Galactic Greatsword+++
+  it: Galactic Greatsword+++
 - id: 0x4E52
-  en: The most powerful of Keyblades. When equipped,
+  en: The most powerful of Swords. When equipped,
 
-      it increases the speed at which the command
+      it is said it changes to match the beauty
 
-      gauge fills.
-  sp: La llave espada más poderosa de todas Hace que el
+      of its wielder.
+  sp: The most powerful of Swords. When equipped,
 
-      indicador de comandos se llene más rápido.
-  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+      it is said it changes to match the beauty
 
-      de commandes se remplit plus vite.
-  gr: Das stärkste aller Schlüsselschwerter.
+      of its wielder.
+  fr: The most powerful of Swords. When equipped,
 
-      Bei Ausrüsten füllt sich die Kommandoleiste
+      it is said it changes to match the beauty
 
-      schneller.
-  it: Il Keyblade più potente. Aumenta la velocità alla
+      of its wielder.
+  gr: The most powerful of Swords. When equipped,
 
-      quale si riempe la barra dei comandi.
+      it is said it changes to match the beauty
+
+      of its wielder.
+  it: The most powerful of Swords. When equipped,
+
+      it is said it changes to match the beauty
+
+      of its wielder.
 - id: 0x4E53
-  en: Royal Radiance++++
-  sp: Corona eterna++++
-  fr: Couronne absolue++++
-  gr: Königsglanz++++
-  it: Splendore reale++++
+  en: Galactic Greatsword++++
+  sp: Galactic Greatsword++++
+  fr: Galactic Greatsword++++
+  gr: Galactic Greatsword++++
+  it: Galactic Greatsword++++
 - id: 0x4E54
-  en: The most powerful of Keyblades. When equipped,
+  en: The most powerful of Swords. When equipped,
 
-      it increases the speed at which the command
+      it is said it changes to match the beauty
 
-      gauge fills.
-  sp: La llave espada más poderosa de todas Hace que el
+      of its wielder.
+  sp: The most powerful of Swords. When equipped,
 
-      indicador de comandos se llene más rápido.
-  fr: Keyblade la plus puissante. Grâce à elle, la jauge
+      it is said it changes to match the beauty
 
-      de commandes se remplit plus vite.
-  gr: Das stärkste aller Schlüsselschwerter.
+      of its wielder.
+  fr: The most powerful of Swords. When equipped,
 
-      Bei Ausrüsten füllt sich die Kommandoleiste
+      it is said it changes to match the beauty
 
-      schneller.
-  it: Il Keyblade più potente. Aumenta la velocità alla
+      of its wielder.
+  gr: The most powerful of Swords. When equipped,
 
-      quale si riempe la barra dei comandi.
+      it is said it changes to match the beauty
+
+      of its wielder.
+  it: The most powerful of Swords. When equipped,
+
+      it is said it changes to match the beauty
+
+      of its wielder.
 - id: 0x3C7D
   en: Gigagash
-  sp: Gigagash
-  fr: Gigagash
-  gr: Gigagash
-  it: Gigagash
+  sp: Gigaestocada  
+  fr: Gigabreak 
+  gr: Gigaschlitzer
+  it: Giga fendente 
 - id: 0x3C96
   en: Gigathrow
-  sp: Gigathrow
-  fr: Gigathrow
-  gr: Gigathrow
-  it: Gigathrow
+  sp: Megalanzamiento 
+  fr: Lancer ultime 
+  gr: Gigawurf
+  it: Gigalancio 
 - id: 0x3C97
-  en: Pan throws her Keyblade.
-  sp: Pan throws her Keyblade.
-  fr: Pan throws her Keyblade.
-  gr: Pan wirft sein Schlüsselschwert auf Gegner.
-  it: Pan throws her Keyblade.
+  en: Pan violently throws her sword.
+  sp: Pan violently throws her sword.
+  fr: Pan violently throws her sword.
+  gr: Pan violently throws her sword.
+  it: Pan violently throws her sword.
 - id: 0x3C81
   en: Charge Tackle
-  sp: Charge Tackle
+  sp: Placaje Cargado
   fr: Charge Tackle
   gr: Charge Tackle
   it: Charge Tackle
@@ -405,7 +485,7 @@
       with a fire ring around her.
 - id: 0x333B
   en: Plate Impact 
-  sp: Plate Impact 
+  sp: Impacto Sismico
   fr: Plate Impact 
   gr: Plate Impact 
   it: Plate Impact 
@@ -426,30 +506,44 @@
 
       little Enemy in an instant. Deals Massive Aoe DMG.
 - id: 0x333D
-  en: Don't use Ther!
-  sp: Don't use Ther!
-  fr: Don't use Ther!
-  gr: Don't use Ther!
-  it: Don't use Ther!
+  en: Vocation Master
+  sp: Vocation Master
+  fr: Vocation Master
+  gr: Vocation Master
+  it: Vocation Master
 - id: 0x333E
-  en: I was not able to make a cool second Limit sorry.
+  en: A limit command that swaps Pan 
 
-      Ther Limit does just too many changes.
-  sp: I was not able to make a cool second Limit sorry.
+      to Mage, casting frizz at will!
+      
+      Consumes all of Sora's MP.
+  sp: Swap Pan to Mage and cast devastating frizz
 
-      Ther Limit does just too many changes.
-  fr: I was not able to make a cool second Limit sorry.
+      spells with her!
+  fr: Swap Pan to Mage and cast devastating frizz
 
-      Ther Limit does just too many changes.
-  gr: I was not able to make a cool second Limit sorry.
+      spells with her!
+  gr: Swap Pan to Mage and cast devastating frizz
 
-      Ther Limit does just too many changes.
-  it: I was not able to make a cool second Limit sorry.
+      spells with her!
+  it: Swap Pan to Mage and cast devastating frizz
 
-      Ther Limit does just too many changes.
+      spells with her!
 - id: 0x0498
   en: Earth Eruption
   sp: Earth Eruption
   fr: Earth Eruption
   gr: Erdausbruch
   it: Earth Eruption
+- id: 0x2F40
+  en: Channel Anger
+  sp: Channel Anger
+  fr: Channel Anger
+  gr: Channel Anger
+  it: Channel Anger
+- id: 0x2F41
+  en: Kafrizzle
+  sp: Kafrizzle
+  fr: Kafrizzle
+  gr: Kafrizzle
+  it: Kafrizzle
